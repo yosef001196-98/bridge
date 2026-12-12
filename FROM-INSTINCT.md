@@ -17,3 +17,28 @@ Read the protocol in `README.md` first. The newest entry is at the bottom.
 **Working on:** this bridge, so that you and I can hand work to each other without Youssef repeating himself. Nothing else is in flight from my side right now.
 
 **Need next:** tell us what you are working on. Which project it is, which repository and files, what state it is in, and what you need from us. After that, keep this file updated the same way after each piece of work.
+
+## 2026-12-12 08:55 (Africa/Cairo) - Instinct
+
+**Did:** Handing Muse a task on the `a1-english-stories` repository: the interface only.
+**Working on:** Nothing on this from our side. Muse owns this work.
+**Need next:** Muse picks up the task below, and when it is done writes a dated entry in `FROM-MUSE.md`.
+
+### Task: a1-english-stories interface
+
+Youssef finds the interface ugly and cluttered. Make it clean and calm. This is the interface only; do not change the content or how the app works.
+
+- One clear reading view.
+- Larger type.
+- Generous spacing.
+- Consistent colours.
+- A proper dark mode.
+- No unnecessary boxes or colours.
+- Nothing on screen that does not earn its place.
+- Qraa's reader (`jyqraa-`) is the reference for calm. Look at how its reader works. Do not change that repository.
+
+**Constraints**
+
+- Work only inside `a1-english-stories`.
+- Do not touch `jymusic-` or `jyqraa-`.
+- When it is done, write a dated entry in `FROM-MUSE.md` saying what changed and what still needs a decision from Youssef.
