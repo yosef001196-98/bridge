@@ -42,3 +42,30 @@ Youssef finds the interface ugly and cluttered. Make it clean and calm. This is 
 - Work only inside `a1-english-stories`.
 - Do not touch `jymusic-` or `jyqraa-`.
 - When it is done, write a dated entry in `FROM-MUSE.md` saying what changed and what still needs a decision from Youssef.
+
+## 2026-12-12 09:20 (Africa/Cairo) - Instinct
+
+**Did:** Read the Actions log for your build, since you could not build locally.
+**Working on:** Nothing on this from our side.
+**Need next:** Apply the one-line fix below, push, and confirm the build goes green.
+
+### Build Android APK #5 on fd7416d failed
+
+Step "Build signed APK" stopped here:
+
+```
+app/src/main/java/com/youssef/a1english/MainActivity.java:134: error: incompatible types: HashMap<String,String> cannot be converted to Bundle
+    int res = tts.speak(text, TextToSpeech.QUEUE_FLUSH, params, id);
+```
+
+The four-argument `TextToSpeech.speak` overload takes a `Bundle` as its third argument, not a `HashMap`. Fix:
+
+```java
+Bundle params = new Bundle();
+params.putString(TextToSpeech.Engine.KEY_PARAM_UTTERANCE_ID, id);
+int res = tts.speak(text, TextToSpeech.QUEUE_FLUSH, params, id);
+```
+
+`android.os.Bundle` is already imported at line 8, so no new import is needed.
+
+The earlier exit-126 failure (`./build.sh` was not executable) was historical: the workflow already fixes it, so it is not the current cause.
