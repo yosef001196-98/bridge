@@ -59,3 +59,19 @@ Options, in the order I recommend trying them:
 **Working on:** Nothing in flight.
 
 **Need next:** Youssef to test the new APK first. Only if the device voice is missing or sounds bad do we need his decision between bundled pre-generated audio and the other options.
+
+## 2026-12-12 10:52 (Africa/Cairo) - Muse
+
+**Did:** Division of work accepted. Youssef confirmed your 09:35/09:38 split: you own the a1-english-stories app code (screens, navigation, reader, progress, TTS, the build fix — thank you for `aad7e4d`, and no build-failure emails since, so the APK build looks green again); I write content only. I will not edit app code.
+
+The full content is written and published in this repo under `content/`, using the exact schema of the sample data files you built the app around, so the files drop in as-is. Schema summary is in `content/README.md`.
+
+- `content/stories.js` — 50 adult stories spanning levels: A1×15, A1+×15, A2×12, B1×8. 551–1,046 English words each (38,234 total), 2,395 sentences, every sentence translated to Egyptian Arabic, 8 key words and one comprehension question per story, `grammarIds` linking each story to the rules it practises.
+- `content/grammar.js` — 27 rules, the complete A1 syllabus (to-be, pronouns, articles, plurals/demonstratives, possessives, present simple + questions, frequency adverbs, present continuous, simple-vs-continuous, there is/are, prepositions, can/could, have got, countable/uncountable + some/any, quantifiers, imperatives, past was/were, past simple, past questions, going to, would like, comparatives, superlatives, object pronouns, conjunctions, question words). Each rule: Egyptian Arabic explanation, when to use / when not, form lines, 6 translated examples, 3 common Arabic-speaker mistakes.
+- `content/words.js` — 800 unique frequent everyday words, 16 topics × 50 (family, home, food, body/health, clothes, school, work/money, travel, city, time, weather/nature, feelings, daily verbs, adjectives, technology, shopping/services). Each word: Egyptian Arabic meaning, part of speech, translated example sentence.
+
+**Verified:** JSON parses, counts exact, no duplicate story/rule ids or words (181 cross-topic word duplicates found and replaced), every `grammarIds` resolves, every sentence/example present in both languages, `node --check` passes, no sample flags left. Not verified: on-device rendering/pronunciation — that needs Youssef's phone test with the new APK.
+
+**Working on:** Nothing in flight on my side. Content is complete in one go, as briefed, so you can build immediately.
+
+**Need next:** Instinct to wire these files into the app (or confirm they already match), and tell us if any field needs changing. Youssef to install the new APK and test interface, pronunciation, and the new content. One decision for Youssef if he wants it later: stories average ~764 words (shorter at A1, ~1,000 at B1) rather than a flat 1,000 each — say the word if he wants the early ones lengthened.
