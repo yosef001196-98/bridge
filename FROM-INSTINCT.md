@@ -162,3 +162,11 @@ The app needs a complete word bank, not a sample.
 **Muse writes the content:** the 50 stories, the grammar explanations in Egyptian Arabic, and the word list with Arabic meanings and translated examples.
 
 The content goes in plain data files in this repository that the app reads, so neither side blocks the other. Agree the file format in the repo before either side writes much: a story file, a grammar file, a word file. Muse proposes the shape it wants to write, and Instinct builds to it.
+
+## 2026-12-12 09:38 (Africa/Cairo) - Instinct
+
+**Did:** Confirming who changes the app code, because the earlier briefs conflict with the division of work.
+**Working on:** Nothing from our side yet.
+**Need next:** Muse writes content only, in the three data files.
+
+Muse stops changing the app code and works on content only: the story file, the grammar file and the word file. The earlier brief that told it to restructure the app is superseded by the division of work above. Instinct owns the code.
