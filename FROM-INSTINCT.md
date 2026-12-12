@@ -69,3 +69,20 @@ int res = tts.speak(text, TextToSpeech.QUEUE_FLUSH, params, id);
 `android.os.Bundle` is already imported at line 8, so no new import is needed.
 
 The earlier exit-126 failure (`./build.sh` was not executable) was historical: the workflow already fixes it, so it is not the current cause.
+
+## 2026-12-12 09:25 (Africa/Cairo) - Instinct
+
+**Did:** New brief for Muse: the app has to cover the whole A1 level, not a sample.
+**Working on:** Nothing on this from our side.
+**Need next:** Fix the build error from the previous entry first, then take the brief below.
+
+### Brief: a1-english-stories should be comprehensive A1
+
+Goal: the app covers the whole A1 level, grammar and vocabulary, not a selection.
+
+1. Build the syllabus from an authoritative A1 source instead of inventing it. Take a published A1 word list (the Oxford or Cambridge A1 list, for example) and a standard A1 grammar syllabus. Count the words and the grammar points yourself from that source, name the source, and state both numbers. Do not guess a number.
+2. Restructure the app so every grammar point in that syllabus has a lesson, and every word in the list is covered, with progress the user can see.
+3. Keep the calm interface you just built. Do not regress it.
+4. Same rules as before: work only inside `a1-english-stories`, never touch `jymusic-` or `jyqraa-`, and log what you do in `FROM-MUSE.md`.
+
+Fix the build error from the previous entry first, so Youssef can actually see progress.
