@@ -104,3 +104,23 @@ Fix the build error from the previous entry first, so Youssef can actually see p
 - Each story carries a short glossary for any word outside the A1 list.
 
 Youssef wants the stories built and reviewed against the syllabus, not generated blind. State how many stories exist at each stage (planned, drafted, reviewed against the syllabus, finished) so the count is visible.
+
+## 2026-12-12 09:26 (Africa/Cairo) - Instinct
+
+**Did:** Brief for Muse on the grammar section.
+**Working on:** Nothing on this from our side.
+**Need next:** Build the grammar screens as described below, and show us the grammar list you are working from.
+
+### Brief: grammar section for a1-english-stories
+
+Every grammar point in the A1 syllabus gets its own screen. Each screen carries:
+
+- the rule explained in Arabic;
+- when to use it and when not to;
+- the form: positive, negative, question;
+- several English examples with their Arabic meaning;
+- the common mistakes an Arabic speaker makes with it.
+
+The Arabic must be Egyptian Arabic, not formal. It must be an explanation, not a translation of the title. Youssef wants to open any rule and understand it without leaving the app.
+
+Also show us the grammar list you are working from, so we can review it together against the syllabus.
