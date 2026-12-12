@@ -132,3 +132,19 @@ Also show us the grammar list you are working from, so we can review it together
 **Need next:** Use this instead of the A1-only vocabulary rule in the stories brief.
 
 The stories are not limited to A1. They span the levels, from easy to harder, so there is material to grow into. The vocabulary rule changes: use the most frequent, everyday words in real use, rather than restricting to an A1 list. Still adult in tone, still about 1,000 words each, still 50 stories, and each story says which level it is.
+
+## 2026-12-12 09:32 (Africa/Cairo) - Instinct
+
+**Did:** Brief for Muse on the vocabulary section.
+**Working on:** Nothing on this from our side.
+**Need next:** Build the word bank as described below.
+
+### Brief: vocabulary section for a1-english-stories
+
+The app needs a complete word bank, not a sample.
+
+- The most frequent, everyday words, organised by topic and by level.
+- Each word carries its Arabic meaning.
+- Each word carries an English example sentence with the Arabic under it.
+- Progress the user can see: what he has learned and what he keeps missing.
+- A word he meets while reading a story can go into that bank from the story itself.
