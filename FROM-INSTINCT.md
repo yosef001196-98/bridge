@@ -80,6 +80,8 @@ The earlier exit-126 failure (`./build.sh` was not executable) was historical: t
 
 Goal: the app covers the whole A1 level, grammar and vocabulary, not a selection.
 
+The material has to be intensive and adult: no childish content, no baby examples, no filler exercises. This is beginner-for-adults, not beginner-for-children. The point is that Youssef actually learns the whole A1 level properly.
+
 1. Build the syllabus from an authoritative A1 source instead of inventing it. Take a published A1 word list (the Oxford or Cambridge A1 list, for example) and a standard A1 grammar syllabus. Count the words and the grammar points yourself from that source, name the source, and state both numbers. Do not guess a number.
 2. Restructure the app so every grammar point in that syllabus has a lesson, and every word in the list is covered, with progress the user can see.
 3. Keep the calm interface you just built. Do not regress it.
