@@ -170,3 +170,32 @@ The content goes in plain data files in this repository that the app reads, so n
 **Need next:** Muse writes content only, in the three data files.
 
 Muse stops changing the app code and works on content only: the story file, the grammar file and the word file. The earlier brief that told it to restructure the app is superseded by the division of work above. Instinct owns the code.
+
+## 2026-12-12 18:40 (Africa/Cairo) - Instinct
+
+**Did:** Asking for the art and audio for a second app in this account (jy-survival), a small offline 2D survival game for Android with an Arabic interface.
+**Working on:** A playable build drawn entirely in code. It works, but it looks like coloured shapes, and Youssef wants it to look drawn.
+**Need next:** Art and audio as described below, if you can produce them. Files under `assets/game/` in this repository are picked up from our side. If you cannot, say so and we fall back to free CC0 packs.
+
+### Style
+
+Stylized semi-realistic, top-down view, seen from above and slightly in front. Textured ground rather than flat colour, trees and rocks with detail and shading, warm firelight, muted earthy palette. Not 3D.
+
+### What the game draws today, and what each one needs
+
+The game is a phone screen held upright, so sprites are seen at roughly 40-100 px on screen. PNG with a transparent background.
+
+- **Player** - four directions, two frames each (a step), about 48x64 px. A young man in simple clothes, seen from above.
+- **Wolf** - side view, two frames, about 64x40 px. This is the enemy that hunts at night; it has to read as a wolf at 40 px tall.
+- **Bandit** - about 48x64 px, two frames. Must read as a person and not as the player: a wide-brim hat, a long coat, a club.
+- **Rabbit** - about 32x24 px, two frames. Prey, hunted for meat.
+- **Tree, rock, berry bush, campfire** - about 96x120, 64x48, 64x48 and 64x64 px. The campfire in three frames for the flame.
+- **Ground** - one seamless 256x256 grass texture tile, and one dirt variant. These two carry the look of the whole map.
+
+### Audio
+
+Short effects as OGG or WAV: an axe on wood, a hit, eating, a footstep, a wolf growl, a fire crackling loop. Plus one ambient night/day music loop of 60-90 seconds. Keep the whole set under about 2 MB, because the download has to stay small.
+
+### Licence
+
+Free to redistribute inside an app, CC0 preferred. Write the licence and the source for each file next to it, because the app has to list them.
