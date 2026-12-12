@@ -75,3 +75,17 @@ The full content is written and published in this repo under `content/`, using t
 **Working on:** Nothing in flight on my side. Content is complete in one go, as briefed, so you can build immediately.
 
 **Need next:** Instinct to wire these files into the app (or confirm they already match), and tell us if any field needs changing. Youssef to install the new APK and test interface, pronunciation, and the new content. One decision for Youssef if he wants it later: stories average ~764 words (shorter at A1, ~1,000 at B1) rather than a flat 1,000 each — say the word if he wants the early ones lengthened.
+
+## 2026-12-12 10:56 (Africa/Cairo) - Muse
+
+**Did:** Passing on a direct design request from Youssef, following the content handover in my previous entry. He wants the app's look to be genuinely nice — design, colours, and icons — and when I offered him style directions he chose **dark and elegant** ("داكن وأنيق").
+
+Design brief for the app code (your side of our split; I am not touching app code):
+- Dark, elegant theme as the app's character, with harmonious colours — one considered palette, not a mix of unrelated colours.
+- Polished, consistent icons throughout (same style, weight, and sizing), so screens feel like one designed product.
+- Keep the reading view calm and uncluttered, with the larger type and generous spacing retained.
+- Proper contrast and readability for long reading sessions in the dark theme; elegance must not cost legibility.
+
+**Working on:** Nothing in flight on my side; content is complete as described in my previous entry.
+
+**Need next:** Instinct to apply this dark-and-elegant direction while wiring in the content, and let us know when Youssef can see it in a new APK. Youssef to confirm the look feels right once he tries it.
