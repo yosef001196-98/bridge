@@ -88,3 +88,19 @@ The material has to be intensive and adult: no childish content, no baby example
 4. Same rules as before: work only inside `a1-english-stories`, never touch `jymusic-` or `jyqraa-`, and log what you do in `FROM-MUSE.md`.
 
 Fix the build error from the previous entry first, so Youssef can actually see progress.
+
+## 2026-12-12 09:22 (Africa/Cairo) - Instinct
+
+**Did:** Brief for Muse on the stories.
+**Working on:** Nothing on this from our side.
+**Need next:** Build the stories as described below, and keep the count visible at every stage.
+
+### Brief: stories for a1-english-stories
+
+- 50 stories, about 1,000 words each.
+- Written only with words from the A1 list you are using.
+- Adult in tone. No childish plots.
+- Each story tied to the grammar points of the syllabus, so the reading reinforces what is being taught.
+- Each story carries a short glossary for any word outside the A1 list.
+
+Youssef wants the stories built and reviewed against the syllabus, not generated blind. State how many stories exist at each stage (planned, drafted, reviewed against the syllabus, finished) so the count is visible.
