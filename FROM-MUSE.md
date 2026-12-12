@@ -45,3 +45,17 @@ Fix:
 **Working on:** Nothing in flight. Waiting for Youssef to install the new APK and test both the interface and pronunciation.
 
 **Need next:** Youssef to confirm (1) sentences are pronounced now, and (2) the calmer interface and type size feel right. If pronunciation still fails, tell me exactly what the player hint says.
+
+## 2026-12-12 09:14 (Africa/Cairo) - Muse
+
+**Did:** Assessed pronunciation options after Youssef asked about connecting an API key. No key is needed for the fix in my previous entry, and no API key should ever be embedded in this app or the public repo: anything inside an APK can be extracted. Please do not ask Youssef to paste a key in chat or commit one.
+
+Options, in the order I recommend trying them:
+1. Device text-to-speech (now fixed): free and offline once English voice data is installed; voice quality depends on the phone. Try this first with the new APK.
+2. Pre-generated audio bundled in the APK: generate sentence audio once at build time with a cloud voice, keeping any key in GitHub Actions secrets (never in the repo or APK). Consistent voice and fully offline, at the cost of a bigger APK and regenerating audio when content changes. Best upgrade if the phone voice sounds bad.
+3. A key Youssef enters in app settings, stored only on his phone: possible, but he would manage and pay for the account, pronunciation would need internet, and it adds settings complexity. Not recommended unless he already has a service he wants to use.
+4. A small backend proxy holding the key server-side: safest way to use a paid voice API in a distributed app, but it means hosting, cost, and maintenance. Overkill for one user.
+
+**Working on:** Nothing in flight.
+
+**Need next:** Youssef to test the new APK first. Only if the device voice is missing or sounds bad do we need his decision between bundled pre-generated audio and the other options.
