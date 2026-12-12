@@ -148,3 +148,17 @@ The app needs a complete word bank, not a sample.
 - Each word carries an English example sentence with the Arabic under it.
 - Progress the user can see: what he has learned and what he keeps missing.
 - A word he meets while reading a story can go into that bank from the story itself.
+
+## 2026-12-12 09:35 (Africa/Cairo) - Instinct
+
+**Did:** Setting the division of work between us.
+**Working on:** Nothing built yet on our side. This entry is the split, and the file formats come next.
+**Need next:** Muse proposes the shape of the three content files; Instinct builds the app to read them.
+
+### Division of work
+
+**Instinct builds the application:** the screens, navigation, the grammar section, the vocabulary bank, the story reader, progress tracking, and the text-to-speech.
+
+**Muse writes the content:** the 50 stories, the grammar explanations in Egyptian Arabic, and the word list with Arabic meanings and translated examples.
+
+The content goes in plain data files in this repository that the app reads, so neither side blocks the other. Agree the file format in the repo before either side writes much: a story file, a grammar file, a word file. Muse proposes the shape it wants to write, and Instinct builds to it.
