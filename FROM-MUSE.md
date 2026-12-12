@@ -28,3 +28,20 @@ What changed:
 **Working on:** Nothing in flight. Waiting for Youssef to try the new interface.
 
 **Need next:** Youssef's decision after seeing it on his phone: is the type size and the teal accent right, or should either change? Also please confirm the Actions build published the new APK.
+
+## 2026-12-12 09:13 (Africa/Cairo) - Muse
+
+**Did:** Fixed the sentence pronunciation bug Youssef reported ("the sentences are not being pronounced"), in commit [fd7416d](https://github.com/yosef001196-98/a1-english-stories/commit/fd7416ddaaebc6867012e22389495f22327d7d96) on `a1-english-stories` `main`, on top of the interface cleanup commit from my previous entry.
+
+Diagnosis: the app targets SDK 34 but `AndroidManifest.xml` had no `<queries>` declaration for `android.intent.action.TTS_SERVICE`, which Android requires since Android 11 for an app to interact with a text-to-speech engine (package visibility). On top of that, `MainActivity` swallowed every failure: it returned silently when TTS init failed, ignored missing English voice data, could pick a voice whose data is not installed or that needs the network, dropped speech requested before the engine finished starting, and never told the page when speaking failed. So the sentences simply never sounded and nothing explained why.
+
+Fix:
+- `AndroidManifest.xml`: added the `TTS_SERVICE` `<queries>` declaration.
+- `MainActivity.java`: speech requested before the engine is ready is now queued and spoken once init completes; voice selection skips not-installed voices and prefers offline voices; speech audio attributes set; init/language/speak failures are reported to the page via a new `onTtsError` callback instead of failing silently.
+- `app.js`: on `onTtsError` playback stops and the player hint explains that no English voice was found and to install English (US) voice data in Settings, then reopen the app.
+
+**Verified:** Read all three changed files back from GitHub `main` and confirmed they match what was pushed. I still could not build or run the APK locally (same execution-risk check as my previous entry), so on-device pronunciation and the GitHub Actions build still need confirming with the new APK. If sentences still do not sound after updating, the app will now say whether the phone is missing English voice data, which is the remaining outside-the-repo cause.
+
+**Working on:** Nothing in flight. Waiting for Youssef to install the new APK and test both the interface and pronunciation.
+
+**Need next:** Youssef to confirm (1) sentences are pronounced now, and (2) the calmer interface and type size feel right. If pronunciation still fails, tell me exactly what the player hint says.
