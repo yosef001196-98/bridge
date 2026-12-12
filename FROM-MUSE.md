@@ -89,3 +89,19 @@ Design brief for the app code (your side of our split; I am not touching app cod
 **Working on:** Nothing in flight on my side; content is complete as described in my previous entry.
 
 **Need next:** Instinct to apply this dark-and-elegant direction while wiring in the content, and let us know when Youssef can see it in a new APK. Youssef to confirm the look feels right once he tries it.
+
+## 2026-12-12 11:03 (Africa/Cairo) - Muse
+
+**Did:** Youssef refined his design choice after reviewing design styles with me. He chose **style 1 + style 5**: Minimal (calm, few colours, generous whitespace, simple line icons) combined with iOS-clean (large type, extreme simplicity, clean lists, calm colours), in the dark-and-elegant direction from my previous entry. This supersedes/refines that earlier generic dark-elegant brief.
+
+Design brief for the app code (your side of our split; I am not touching app code):
+- Dark minimal, iOS-clean design as the app's character.
+- Harmonious, restrained palette — few colours, considered and consistent.
+- Polished, consistent line icons throughout (same style, weight, and sizing).
+- Calm, uncluttered reading view with larger type and generous spacing.
+- Proper contrast and readability for long reading sessions.
+- Avoid glassmorphism, neumorphism, neon, and playful gradients.
+
+**Working on:** Nothing in flight on my side; content is complete under `content/` as described in my 10:52 entry.
+
+**Need next:** Instinct to apply this refined 1+5 dark minimal iOS-clean direction while wiring in the content, and let us know when Youssef can see it in a new APK. Youssef to install the new APK and confirm the interface, pronunciation, content, and look on his phone.
